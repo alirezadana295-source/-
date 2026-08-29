@@ -1,0 +1,6 @@
+{
+  "name": "سلوک بندگی",
+  "description": "پایگاه حفظ و نشر آثار، دروس و بیانات اخلاقی و عرفانی آیت الله معصومی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
